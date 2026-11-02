@@ -1,0 +1,64 @@
+=== 1. DATA QUALITY CONTROL ===
+Responses received: 129,880 | columns: 24 | rating attributes: 14
+  duplicate_id          0
+  under_18          9,847
+  out_of_range          0
+  straight_liner       33
+  missing Arrival Delay: 393 (kept; excluded only from delay analysis)
+  '0' ratings (= not applicable): 20,134 cells in 10,313 responses -> treated as missing, NOT as a low score
+Removed: 9,879 (7.6%) | clean base: 120,001
+  Sensitivity: satisfied among ALL respondents 43.4% | under-18 only 16.7% -> excluding under-18s raises the headline; report the base as adult passengers (18+)
+
+=== 2. HEADLINE SCORES ===
+Overall satisfied: 45.6% (n=120,001)
+Lowest 3 attributes by top-2-box (4 or 5 out of 5):
+  In-flight Wifi Service: 31.7%
+  Ease of Online Booking: 34.3%
+  Gate Location: 37.0%
+Highest 3:
+  In-flight Service: 62.6%
+  Baggage Handling: 62.0%
+  Seat Comfort: 57.5%
+
+=== 3. BANNER TABLE: % SATISFIED WITH COLUMN SIGNIFICANCE (95%) ===
+Class (chi-square p=0):
+  [A] Business                 n= 60,488  satisfied 70.2%  higher than: BC
+  [B] Economy                  n= 51,156  satisfied 19.7%  higher than: -
+  [C] Economy Plus             n=  8,357  satisfied 26.2%  higher than: B
+Type of Travel (chi-square p=0):
+  [A] Business                 n= 86,826  satisfied 59.2%  higher than: B
+  [B] Personal                 n= 33,175  satisfied 10.1%  higher than: -
+Customer Type (chi-square p=0):
+  [A] First-time               n= 22,343  satisfied 24.0%  higher than: -
+  [B] Returning                n= 97,658  satisfied 50.6%  higher than: A
+Gender (chi-square p=3.65e-05):
+  [A] Female                   n= 60,895  satisfied 45.0%  higher than: -
+  [B] Male                     n= 59,106  satisfied 46.2%  higher than: A
+
+=== 4. KEY DRIVER ANALYSIS ===
+Model: logistic regression on the 14 ratings, test AUC 0.907 (ratings alone explain satisfaction well)
+Top 5 drivers by relative importance:
+  Online Boarding: 28.5% of importance | top-2-box 52.7%
+  In-flight Wifi Service: 20.2% of importance | top-2-box 31.7%
+  Leg Room Service: 11.1% of importance | top-2-box 52.3%
+  On-board Service: 9.9% of importance | top-2-box 53.2%
+  In-flight Entertainment: 8.4% of importance | top-2-box 53.5%
+Attributes with a negative coefficient once others are controlled (overlap with other items): Departure and Arrival Time Convenience, Food and Drink, Gate Location
+Importance-performance quadrants (split at medians):
+  Fix first: In-flight Wifi Service, Cleanliness
+  Protect: Online Boarding, Leg Room Service, On-board Service, In-flight Entertainment, Seat Comfort
+  Maintain: Baggage Handling, In-flight Service
+  Monitor: Check-in Service, Ease of Online Booking, Departure and Arrival Time Convenience, Food and Drink, Gate Location
+
+=== 5. SEGMENT GAP: BUSINESS TRIP IN BUSINESS CLASS vs PERSONAL TRIP IN ECONOMY ===
+Segment A n=58,273 satisfied 72.5% | Segment B n=27,248 satisfied 10.1%
+Travel type x class (% satisfied): Business trip in Business 72.5%; Business trip in Economy 30.7%; Business trip in Economy Plus 40.0%; Personal trip in Business 11.6%; Personal trip in Economy 10.1%; Personal trip in Economy Plus 8.9%
+Biggest top-2-box gaps (A minus B): Online Boarding +34.2 pts, Leg Room Service +25.1 pts, In-flight Entertainment +23.7 pts
+Smallest gaps: Check-in Service +5.3 pts, Gate Location +6.6 pts, Food and Drink +7.8 pts
+Rated LOWER by segment A (reverse gap): Departure and Arrival Time Convenience -29.2 pts
+
+=== 6. ARRIVAL DELAY vs SATISFACTION ===
+  On time    n= 67,309  satisfied 49.4%
+  1-15 min   n= 25,079  satisfied 43.5%
+  16-60 min  n= 18,913  satisfied 38.3%
+  60+ min    n=  8,343  satisfied 38.0%

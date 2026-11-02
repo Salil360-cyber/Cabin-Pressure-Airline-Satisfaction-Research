@@ -1,0 +1,6 @@
+airline_passenger_satisfaction.csv
+outputs/clean_responses.csv
+__pycache__/
+*.pyc
+.DS_Store
+~$*.xlsx

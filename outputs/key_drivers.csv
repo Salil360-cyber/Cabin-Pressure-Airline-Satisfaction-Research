@@ -1,0 +1,15 @@
+,std_coef,relative_importance,correlation,top2box,quadrant
+Online Boarding,1.187,0.2852,0.552,0.5269,Protect
+In-flight Wifi Service,0.84,0.2018,0.38,0.3171,Fix first
+Leg Room Service,0.463,0.1112,0.333,0.5226,Protect
+On-board Service,0.411,0.0988,0.335,0.5317,Protect
+In-flight Entertainment,0.35,0.0842,0.411,0.5354,Protect
+Check-in Service,0.319,0.0765,0.247,0.4806,Monitor
+Seat Comfort,0.228,0.0548,0.355,0.5746,Protect
+Ease of Online Booking,0.151,0.0363,0.223,0.3428,Monitor
+Cleanliness,0.109,0.0261,0.315,0.486,Fix first
+Baggage Handling,0.064,0.0153,0.265,0.6204,Maintain
+In-flight Service,0.041,0.0098,0.262,0.6256,Maintain
+Departure and Arrival Time Convenience,-0.753,0.0,-0.045,0.4772,Monitor
+Food and Drink,-0.115,0.0,0.213,0.4548,Monitor
+Gate Location,-0.002,0.0,-0.003,0.3702,Monitor
