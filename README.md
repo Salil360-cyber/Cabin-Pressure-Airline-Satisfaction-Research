@@ -6,6 +6,8 @@ Market research analysis of **129,880 real survey responses** (public dataset): 
 
 ![Importance-performance matrix](outputs/charts/02_importance_performance.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Key findings (adult passengers, n = 120,001)
 
 | # | Finding |
